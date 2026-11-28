@@ -1,11 +1,11 @@
 {
   "store": "cotitoc.com",
   "name": "cotitoc.com",
-  "fetched_at": "2026-11-28T09:35:26+00:00",
+  "fetched_at": "2026-11-28T21:27:23+00:00",
   "source_url": "https://cotitoc.com/collections/all?sort_by=created-descending&key=2026up",
   "status_code": 200,
   "error": null,
-  "html_bytes": 99772,
+  "html_bytes": 99898,
   "product_count": 0,
   "products": []
 }
