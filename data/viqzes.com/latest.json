@@ -1,11 +1,11 @@
 {
   "store": "viqzes.com",
   "name": "viqzes.com",
-  "fetched_at": "2026-12-18T14:29:37+00:00",
+  "fetched_at": "2026-12-18T23:13:50+00:00",
   "source_url": "https://viqzes.com/collections/all?sort_by=created-descending",
   "status_code": 200,
   "error": null,
-  "html_bytes": 95836,
+  "html_bytes": 95835,
   "product_count": 0,
   "products": []
 }
