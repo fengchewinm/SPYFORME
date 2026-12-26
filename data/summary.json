@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:37:18+00:00",
+  "generated_at": "2026-12-26T07:56:33+00:00",
   "stores": {
     "cotitoc.com": {
       "status": 200,
@@ -14,7 +14,7 @@
       "url": "https://viqzes.com/collections/all?sort_by=created-descending"
     },
     "bestjas.com": {
-      "status": 200,
+      "status": 500,
       "error": null,
       "products": 0,
       "url": "https://bestjas.com/collections/all?sort_by=created-descending&key=bestjas2024"

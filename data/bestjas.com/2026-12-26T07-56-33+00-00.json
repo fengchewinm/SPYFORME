@@ -1,11 +1,11 @@
 {
   "store": "bestjas.com",
   "name": "bestjas.com",
-  "fetched_at": "2026-12-25T23:37:18+00:00",
+  "fetched_at": "2026-12-26T07:56:33+00:00",
   "source_url": "https://bestjas.com/collections/all?sort_by=created-descending&key=bestjas2024",
-  "status_code": 200,
+  "status_code": 500,
   "error": null,
-  "html_bytes": 111091,
+  "html_bytes": 11303,
   "product_count": 0,
   "products": []
 }
