@@ -1,11 +1,11 @@
 {
   "store": "storekyloe.co.uk",
   "name": "storekyloe.co.uk",
-  "fetched_at": "2026-12-27T07:57:01+00:00",
+  "fetched_at": "2026-12-27T14:59:23+00:00",
   "source_url": "https://storekyloe.co.uk/collections/all-products?sort_by=created-descending",
   "status_code": 200,
   "error": null,
-  "html_bytes": 86724,
+  "html_bytes": 86775,
   "product_count": 0,
   "products": []
 }
